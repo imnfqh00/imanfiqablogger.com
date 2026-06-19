@@ -1,0 +1,1062 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IMNFQH'S PAGE</title>
+
+<link rel="icon" type="image/png" href="rabbit.jpeg">
+
+<link rel="stylesheet" href ="individual.css"
+
+link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+    --primary: #3D0C11;
+    --secondary: #7D1128;
+    --accent: #B0263E;
+    --light: #cb3c94;
+    --white: #a24c79;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    scroll-behavior: smooth; 
+}
+
+body {
+    background-image: linear-gradient(135deg, rgba(145, 99, 115, 0.94), rgba(157, 116, 130, 0.94)), 
+                      url(fam.jpeg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #222;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* HEADER SECTION */
+.header {
+    background-image: linear-gradient(135deg, rgba(61, 12, 17, 0.85), rgba(193, 98, 118, 0.8)), 
+                      url('brown25.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 80px 20px 60px 20px;
+    text-align: center;
+    color: #fff;
+    box-shadow: 0 10px 30px rgba(61, 12, 17, 0.2);
+}
+
+.header h1 {
+    font-size: 3.5rem;
+    text-shadow: 0 4px 15px rgba(0,0,0,0.35); 
+    letter-spacing: 1px;
+}
+
+.header p {
+    margin-top: 10px;
+    color: #c34d64;
+    letter-spacing: 4px; 
+    text-shadow: 0 2px 8px rgba(0,0,0,0.3); 
+    font-weight: 500;
+}
+
+.header-icon-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.icon-link {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 4px solid rgba(255, 255, 255, 0.85);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    display: inline-block;
+    background: #fff;
+}
+
+.icon-link img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.icon-link:hover {
+    transform: translateY(-6px) scale(1.1);
+    border-color: #fff;
+    box-shadow: 0 14px 28px rgba(155, 55, 55, 0.897);
+}
+
+/* ========================================================
+   GAYA KHAS UNTUK JADUAL BIODATA YANG MODEN DAN PREMIUM 
+   ======================================================== */
+.biodata-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin: 25px 0 35px 0;
+    background: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid rgba(125, 17, 40, 0.12);
+    box-shadow: 0 10px 30px rgba(125, 17, 40, 0.04), 0 1px 3px rgba(0, 0, 0, 0.02);
+}
+
+/* Pendas/Header Jadual (Th) */
+.biodata-table th {
+    background: linear-gradient(135deg, #3D0C11 0%, #7D1128 100%);
+    color: #ffffff; /* Ditukar kepada putih murni supaya kontra teks jelas */
+    text-align: left;
+    padding: 16px 22px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 3px solid #B0263E;
+}
+
+/* Sel Kandungan (Td) */
+.biodata-table td {
+    padding: 16px 22px;
+    border-bottom: 1px solid rgba(125, 17, 40, 0.15);
+    color: #441313;
+    font-size: 0.98rem;
+    line-height: 1.5;
+}
+
+/* Menghilangkan garisan bawah pada baris terakhir supaya lengkungan kekal bulat */
+.biodata-table tr:last-child td {
+    border-bottom: none;
+}
+
+/* Lajur Pertama (Details) */
+.biodata-table td:first-child {
+    width: 30%;
+    background-color: rgba(125, 17, 40, 0.02);
+    border-right: 1px solid rgba(125, 17, 40, 0.08);
+}
+
+.biodata-table td b {
+    color: #3D0C11; 
+    font-weight: 600;
+    display: inline-block;
+}
+
+/* Lajur Kedua (Information) */
+.biodata-table td:last-child {
+    color: #350f0f;
+    font-weight: 400;
+}
+
+/* Warna latar belakang selang-seli (Zebra Striping) - Ditukar kepada pudar lembut supaya kemas */
+.biodata-table tr:nth-child(even) {
+    background-color: rgba(125, 17, 40, 0.025);
+}
+
+/* Kesan Hover Interaktif */
+.biodata-table tr {
+    transition: all 0.25s ease;
+}
+
+.biodata-table tr:hover {
+    background-color: rgba(176, 38, 62, 0.06);
+    transform: translateY(-1px);
+    box-shadow: inset 4px 0 0 #5e0b18; 
+}
+
+/* LAYOUT CONTAINER */
+.main-container {
+    display: flex;
+    max-width: 1400px;
+    width: 100%;
+    margin: 40px auto;
+    padding: 0 20px;
+    gap: 30px;
+    flex: 1;
+}
+
+/* SIDEBAR NAVIGATION */
+.sidebar {
+    width: 290px;
+    background: rgba(61,12,17,.95);
+    padding: 30px;
+    border-radius: 28px;
+    position: sticky;
+    top: 20px;
+    height: fit-content;
+    box-shadow: 0 20px 40px rgba(61,12,17,.15);
+}
+
+.sidebar h2 {
+    color: #fff;
+    margin-bottom: 20px;
+    border-left: none;
+    padding-left: 0;
+}
+
+.menu a {
+    display: block;
+    color: #fff;
+    text-decoration: none;
+    padding: 14px 18px;
+    margin: 8px 0;
+    border-radius: 14px;
+    cursor: pointer;
+}
+
+.menu a:hover, 
+.menu a.active {
+    background: linear-gradient(135deg,#B0263E,#7D1128);
+    box-shadow: 0 8px 20px rgba(125,17,40,0.3);
+}
+
+/* CONTENT & TABS */
+.content {
+    flex: 1;
+}
+
+.tab {
+    display: none;
+    animation: fadeInUp 0.6s ease;
+}
+
+.tab.active {
+    display: block;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* CARD COMPONENTS */
+.card {
+    background: rgba(255, 255, 255, 0.86); 
+    backdrop-filter: blur(12px); 
+    -webkit-backdrop-filter: blur(12px);
+    padding: 35px;
+    border-radius: 28px;
+    margin-bottom: 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.04);
+    border: 1px solid rgba(255,255,255,0.6);
+}
+
+.hero {
+    text-align: center;
+}
+
+.hero img.profile-main {
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid #fff;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    margin-bottom: 15px;
+}
+
+.datetime-container {
+    background: rgba(61, 12, 17, 0.06);
+    border: 1px solid rgba(61, 12, 17, 0.1);
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 50px;
+    margin: 15px 0 25px 0;
+    font-weight: 500;
+    color: #3D0C11;
+    font-size: 0.95rem;
+    letter-spacing: 0.5px;
+}
+
+/* LOCAL NAVIGATION / ANCHOR BUTTONS */
+.local-nav {
+    margin: 15px 0;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.anchor-btn {
+    background: transparent;
+    border: 1.5px solid var(--accent);
+    color: var(--secondary);
+    padding: 8px 16px;
+    border-radius: 30px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.anchor-btn:hover {
+    background: linear-gradient(135deg, #B0263E, #7D1128);
+    color: #fff;
+    border-color: transparent;
+    transform: translateY(-2px);
+}
+
+/* TYPOGRAPHY */
+h1.page {
+    color: #3D0C11;
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #7D1128;
+    margin-bottom: 15px;
+    border-left: 4px solid #B0263E;
+    padding-left: 12px;
+}
+
+/* EXPERIENCE SECTION */
+.experience-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    margin: 20px 0 35px 0;
+}
+
+.exp-box {
+    background: rgba(250, 247, 245, 0.85);
+    border: 1px solid #efe5df;
+    padding: 25px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.02);
+}
+
+.exp-box:hover {
+    transform: translateY(-5px);
+    background: rgba(255, 255, 255, 0.95);
+    border-color: #B0263E;
+    box-shadow: 0 10px 25px rgba(125, 17, 40, 0.08);
+}
+
+.exp-badge {
+    align-self: flex-start;
+    background: #3D0C11;
+    color: #fff;
+    padding: 4px 14px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+    letter-spacing: 0.5px;
+}
+
+.exp-badge.highlight {
+    background: #B0263E;
+}
+
+.exp-box h3 {
+    color: #7D1128;
+    font-size: 1.15rem;
+    margin-bottom: 10px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.exp-box p {
+    font-size: 0.92rem;
+    color: #444;
+    line-height: 1.5;
+}
+
+/* EDUCATION SECTION */
+.edu-list {
+    display: flex; 
+    flex-direction: column; 
+    gap: 20px;
+}
+
+.edu-item {
+    display: flex; 
+    align-items: center; 
+    background: rgba(250,247,245,0.85); 
+    padding: 20px; 
+    border-radius: 20px; 
+    border: 1px solid #efe5df;
+}
+
+.edu-badge {
+    width: 65px; 
+    height: 65px; 
+    background: #fff; 
+    border-radius: 14px; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    margin-right: 20px; 
+    flex-shrink: 0;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    border: 1px solid #efe5df;
+}
+
+.edu-badge img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain; 
+    padding: 4px; 
+}
+
+.edu-details h3 {
+    color: #3D0C11; 
+    font-size: 1.2rem;
+}
+
+.edu-details p {
+    color: #666; 
+    font-size: 0.95rem; 
+    margin-top: 5px;
+}
+
+.school-name {
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.school-link {
+    color: #7D1128;
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-block;
+}
+
+.school-link:hover {
+    color: #B0263E;
+    text-decoration: underline;
+}
+
+.edu-stream, 
+.edu-subjects {
+    font-size: 0.9rem;
+    color: #555;
+    margin-top: 3px;
+    line-height: 1.4;
+    text-align: left;
+}
+
+.edu-stream b, 
+.edu-subjects b {
+    color: #3D0C11;
+}
+
+.edu-year {
+    display: inline-block; 
+    background: #f7cfd7; 
+    color: #3D0C11; 
+    padding: 3px 12px; 
+    border-radius: 20px; 
+    font-size: 0.8rem; 
+    font-weight: 600; 
+    margin-top: 10px;
+}
+
+/* FAMILY SECTION */
+.family-grid {
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+    gap: 20px; 
+    margin-bottom: 25px;
+}
+
+.parent-card {
+    background: rgba(250, 247, 245, 0.85); 
+    padding: 25px; 
+    border-radius: 24px; 
+    text-align: center; 
+    border: 1px solid #efe5df;
+}
+
+.parent-img {
+    width: 110px; 
+    height: 110px; 
+    border-radius: 50%; 
+    object-fit: cover; 
+    margin: 0 auto 15px auto; 
+    border: 4px solid #fff; 
+    box-shadow: 0 8px 15px rgba(0,0,0,0.08); 
+    display: block;
+}
+
+.parent-card h3 {
+    color: #3D0C11; 
+    font-size: 1.2rem; 
+    margin-bottom: 4px;
+}
+
+.parent-card p {
+    color: #7D1128; 
+    font-weight: 500; 
+    font-size: 0.95rem;
+}
+
+/* MEDIA & SONGS SECTION */
+.media-grid {
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+    gap: 20px; 
+    margin-top: 20px;
+}
+
+.media-box {
+    background: rgba(250,247,245,0.85); 
+    padding: 20px; 
+    border-radius: 20px; 
+    border: 1px solid #efe5df; 
+    text-align: left;
+}
+
+.media-box h3 {
+    color: #3D0C11; 
+    margin-bottom: 12px; 
+    font-size: 1.1rem;
+}
+
+.media-box video {
+    width: 100%; 
+    border-radius: 12px; 
+    background: #000; 
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.media-box audio {
+    width: 100%; 
+    margin-top: 10px;
+}
+
+/* GALLERY SECTION */
+.photo-section-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #3D0C11;
+    margin: 25px 0 12px 0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.grid-photo-4 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.grid-photo-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.photo-box {
+    background: #efe5df;
+    border-radius: 18px;
+    overflow: hidden;
+    aspect-ratio: 1/1;
+    border: 1px solid rgba(125,17,40,0.1);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.03);
+}
+
+.photo-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.photo-box:hover img {
+    transform: scale(1.08);
+}
+
+/* CONTACT & IMAGE MAPS SECTION */
+.contact-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    align-items: stretch;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+}
+
+.box {
+    background: rgba(250, 247, 245, 0.85);
+    padding: 20px 25px;
+    border-radius: 18px;
+    text-align: left;
+    border: 1px solid #efe5df;
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.box:hover {
+    background: #f3eae5;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+}
+
+.box h3 {
+    color: #7D1128;
+    font-size: 1.05rem;
+    margin-bottom: 5px;
+}
+
+.box p {
+    font-size: 0.95rem;
+    color: #444;
+}
+
+.map-box {
+    background: rgba(250, 247, 245, 0.85);
+    border: 1px solid #efe5df;
+    border-radius: 24px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.02);
+    text-align: center;
+}
+
+.map-box h3 {
+    color: #3D0C11;
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+    align-self: flex-start;
+    border-left: 4px solid #B0263E;
+    padding-left: 10px;
+}
+
+.map-box p {
+    font-size: 0.85rem;
+    color: #666;
+    margin-bottom: 15px;
+    align-self: flex-start;
+    text-align: left;
+}
+
+.image-map-container {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    border: 1px solid #efe5df;
+}
+
+.image-map-container img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* FOOTER SECTION */
+.footer {
+    background: #3D0C11;
+    color: #fff;
+    text-align: center;
+    padding: 40px;
+    margin-top: auto;
+}
+
+/* RESPONSIVE MEDIA QUERIES */
+@media(max-width: 992px) {
+    .main-container {
+        flex-direction: column;
+    }
+    .sidebar {
+        width: 100%;
+        position: relative;
+        top: 0;
+    }
+    .grid-photo-4, 
+    .grid-photo-3 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .edu-item {
+        flex-direction: column; 
+        text-align: center;
+    }
+    .edu-badge {
+        margin-right: 0; 
+        margin-bottom: 15px;
+    }
+    .contact-layout {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+<body>
+
+<header class="header">
+<h1>WELCOME TO IMNFQH'S PAGE 💙</h1>
+<p>A PIECE OF LIFE, MEMORIES AND LEARNING THAT I WANT TO IMMORTALIZE</p>
+
+<div class="header-icon-container">
+    <a href="https://www.tiktok.com/@qyowoo._" target="_blank" class="icon-link" title="MY TIKTOK">
+        <img src="imanfiqah.jpeg" alt="MY TIKTOK">
+    </a>
+    
+    <a href="https://www.instagram.com/imn.fqh/" target="_blank" class="icon-link" title="MY INSTAGRAM">
+        <img src="imanfiqah2.jpeg" alt="MY INSTAGRAM">
+    </a>
+</div>
+</header>
+
+<div class="main-container">
+<aside class="sidebar">
+<h2>Navigation</h2>
+<div class="menu">
+<a id="menu-home" class="active" onclick="showTab('home',this)">Home</a>
+<a id="menu-biodata" onclick="showTab('biodata',this)">Biodata</a>
+<a id="menu-experience" onclick="showTab('experience',this)">Experience</a>
+<a id="menu-education" onclick="showTab('education',this)">Education</a>
+<a id="menu-family" onclick="showTab('family',this)">Family</a>
+<a id="menu-gallery" onclick="showTab('gallery',this)">Gallery</a>
+<a id="menu-contact" onclick="showTab('contact',this)">Contact</a>
+</div>
+</aside>
+
+<main class="content">
+
+<div id="home" class="tab active">
+<h1 class="page">Home</h1>
+<div class="card hero">
+<img src="sofa.jpeg" class="profile-main" alt="profile">
+<h2>NURUL IMAN AFIQAH BINTI MOHD ESA </h2>
+<p>Student • Write • Inspire • Repeat </p>
+
+<div class="datetime-container">
+    📅 <span id="live-date">Loading date...</span> | 🕒 <span id="live-time">Loading time...</span>
+</div>
+
+<div class="local-nav">
+    <a href="https://zuscoffee.com/2022/05/19/double-chocolate-chip-frappe/" class="anchor-btn">🥤Jump to See My Calm Drink</a>
+    <button class="anchor-btn" onclick="navigateToTab('education', 'academic-section')">📜 Click to View My Academic Background</button>
+</div>
+
+<h2>"A journey of learning, growth and professional development." </h2>
+
+<div class="media-grid" id="my-happy-songs">
+<div class="media-box">
+<h3>📹 MY FAVOURITE SONG</h3>
+<video controls>
+<source src="songmv.mp4" type="video/mp4">
+</video>
+</div>
+<div class="media-box">
+<h3>🎵 MY HAPPY PLACE</h3>
+<audio controls>
+                    <source src="ombak.mp3" type="audio/mpeg">
+                </audio>
+</div>
+</div>
+</div>
+</div>
+
+<div id="biodata" class="tab">
+<h1 class="page">Biodata</h1>
+<div class="card">
+<h2>About Me</h2>
+
+<table class="biodata-table">
+  <tr>
+    <th>Personal Details</th>
+    <th>Information</th>
+  </tr>
+  <tr>
+    <td><b>Full Name</b></td>
+    <td>Nurul Iman Afiqah binti Mohd Esa</td>
+  </tr>
+  <tr>
+    <td><b>Age</b></td>
+    <td>21 years</td>
+  </tr>
+  <tr>
+    <td><b>Date of Birth</b></td>
+    <td>29 August 2005</td>
+  </tr>
+  <tr>
+    <td><b>Place of Birth</b></td>
+    <td>Johor Bahru, Johor</td>
+  </tr>
+  <tr>
+    <td><b>Hobby</b></td>
+    <td>Bowling, Food Hunting</td>
+  </tr>
+  <tr>
+    <td><b>Ambition</b></td>
+    <td>Administrative Executive</td>
+  </tr>
+</table>
+
+<h3 class="photo-section-title">📸 My Personal Snaps </h3>
+<div class="grid-photo-4">
+<div class="photo-box"><img src="perak.jpeg" alt="Bio 1"></div>
+<div class="photo-box"><img src="imanfiqa3.jpeg" alt="Bio 2"></div>
+<div class="photo-box"><img src="rayafq.jpeg" alt="Bio 3"></div>
+<div class="photo-box"><img src="arkib.jpeg" alt="Bio 4"></div>
+</div>
+</div>
+</div>
+
+<div id="experience" class="tab">
+<h1 class="page">Experience</h1>
+<div class="card">
+<h2>Activities</h2>
+
+<div class="experience-grid">
+    <div class="exp-box">
+        <div class="exp-badge">2023-2024</div>
+        <h3>🌿PART TIME CASHIER</h3>
+        <p><b> •Pasar Hosey Sdn. Bhd. </b><br>Handled cash and electronic payment transactions, maintained transaction accuracy, assisted customers with inquiries, and ensured smooth daily store operations.</p>
+        <a href="https://www.facebook.com/pasarhosey/?locale=ms_MY" target="_blank" class="school-link">🌐</a>
+    </div>
+
+    <div class="exp-box">
+        <div class="exp-badge">2025</div>
+        <h3>🌿PART TIME SCHOOL SPORT SHOP</h3>
+        <p><b>•Safizman Collection</b><br>Assisted customers with product selection, handled cashier transactions, managed stock replenishment, and maintained store cleanliness while providing excellent customer service.</p>
+         <a href="https://www.canggihgo.com/contactus/" target="_blank" class="school-link">🌐</a>
+    </div>
+
+    <div class="exp-box">
+        <div class="exp-badge">2026</div>
+        <h3>🌿INDUSTRIAL TRAINING</h3>
+        <p><b>•Seiko Denki (M) Sdn. Bhd.</b><br>Project Department, Supported project execution activities, prepared project documentation, monitored project progress and collaborated with team members to ensure timely completion of assigned tasks.</p>
+        <a href="https://www.seikodenki.com.my/" target="_blank" class="school-link">🌐</a>
+    </div>
+</div>
+
+<h3 class="photo-section-title">💼 Work Memories </h3>
+<div class="grid-photo-3">
+<div class="photo-box"><img src="intern.jpeg" alt="Experience 1"></div>
+<div class="photo-box"><img src="hosey1.jpeg" alt="Experience 2"></div>
+<div class="photo-box"><img src="project.jpeg" alt="Experience 3"></div>
+</div>
+</div>
+</div>
+
+<div id="education" class="tab">
+<h1 class="page">Education</h1>
+<div class="card">
+<h2 id="academic-section">Academic Background</h2>
+<div class="edu-list">
+
+<div class="edu-item">
+<div class="edu-badge">
+    <img src="skkp2.jpeg" alt="SK Kangkar Pulai 2">
+</div>
+<div class="edu-details">
+<h3>PRIMARY SCHOOL</h3>
+<p class="school-name">
+    <a href="https://ms.wikipedia.org/wiki/Sekolah_Kebangsaan_Kangkar_Pulai_2" target="_blank" class="school-link">SK KANGKAR PULAI 2 🌐</a>
+</p>
+<p class="edu-stream"><b>LEVEL:</b> UPSR</p>
+<p class="edu-subjects"><b>COURSE:</b> 1. Bahasa Melayu 2. English 3. Matematik 4. Sains 5. Sejarah 6. Pendidikan Islam </p>
+<span class="edu-year">2012-2017</span>
+</div>
+</div>
+
+<div class="edu-item">
+<div class="edu-badge">
+    <img src="smkkp.jpeg" alt="SMK Kangkar Pulai">
+</div>
+<div class="edu-details">
+<h3>HIGH SCHOOL</h3>
+<p class="school-name">
+    <a href="https://www.facebook.com/SMKKPJEA1100/" target="_blank" class="school-link">SMK KANGKAR PULAI 🌐</a>
+</p>
+<p class="edu-stream"><b>LEVEL:</b> SPM </p>
+<p class="edu-subjects"><b>COURSE:</b> 1. Accounting 2. Addmath 3. Business </p>
+<span class="edu-year">2018-2023</span>
+</div>
+</div>
+
+<div class="edu-item">
+<div class="edu-badge">
+    <img src="uitm1.jpeg" alt="UiTM Segamat">
+</div>
+<div class="edu-details">
+<h3>UNIVERSITY</h3>
+<p class="school-name">
+    <a href="https://www.facebook.com/uitmjohorofficial/?locale=ms_MY" target="_blank" class="school-link">UiTM BRANCH JOHOR, CAMPUS SEGAMAT 🌐</a>
+</p>
+<p class="edu-stream"><b>LEVEL:</b> Diploma </p>
+<p class="edu-subjects"><b>COURSE:</b> Diploma in Information Management </p>
+<span class="edu-year">2024-PRESENT</span>
+</div>
+</div>
+
+</div>
+
+<h3 class="photo-section-title">📜 My Study Life </h3>
+<div class="grid-photo-3">
+<div class="photo-box"><img src="aap2.jpeg" alt="Edu 1"></div>
+<div class="photo-box"><img src="polis.jpeg" alt="Edu 2"></div>
+<div class="photo-box"><img src="hamud,2.jpeg" alt="Edu 3"></div>
+</div>
+</div>
+</div>
+
+<div id="family" class="tab">
+<h1 class="page">Family</h1>
+<div class="card">
+<h2>My Support System</h2>
+<div class="family-grid">
+<div class="parent-card">
+<img src="ayah.jpeg" class="parent-img" alt="Father">
+<h3>MOHD ESA BIN MOHD SA'AD</h3>
+<p>Ayah</p>
+</div>
+<div class="parent-card">
+<img src="mama.jpeg" class="parent-img" alt="Mother">
+<h3>EMA BINTI ELIAS</h3>
+<p>Mama</p>
+</div>
+</div>
+
+<h3 class="photo-section-title">👨‍👩‍👧 MY FAMILY </h3>
+<div class="grid-photo-4">
+<div class="photo-box"><img src="fambiru.jpeg" alt="Family 1"></div>
+<div class="photo-box"><img src="family1.jpeg" alt="Family 2"></div>
+<div class="photo-box"><img src="iman25.jpeg" alt="Family 3"></div>
+<div class="photo-box"><img src="gegirl.jpeg" alt="Family 4"></div>
+</div>
+</div>
+</div>
+
+<div id="gallery" class="tab">
+<h1 class="page">Gallery</h1>
+<div class="card">
+<h2>Collected Visual Memories</h2>
+<div class="grid-photo-4">
+    <div class="photo-box"><img src="hamud1.jpeg" alt="Gallery 1"></div>
+    <div class="photo-box"><img src="aunty.jpeg" alt="Gallery 2"></div>
+    <div class="photo-box"><img src="solehah.2.jpeg" alt="Gallery 3"></div>
+    <div class="photo-box"><img src="tea.jpeg" alt="Gallery 4"></div>
+    
+    <div class="photo-box"><img src="jsi.jpeg" alt="Gallery 5"></div>
+    <div class="photo-box"><img src="mamayah.jpeg" alt="Gallery 6"></div>
+    <div class="photo-box"><img src="faminma.jpeg" alt="Gallery 7"></div>
+    <div class="photo-box"><img src="hamud3.jpeg" alt="Gallery 8"></div>
+    
+    <div class="photo-box"><img src="gundut.jpeg" alt="Gallery 9"></div>
+    <div class="photo-box"><img src="seiko.jpeg" alt="Gallery 10"></div>
+    <div class="photo-box"><img src="akim.jpeg" alt="Gallery 11"></div>
+    <div class="photo-box"><img src="esma.jpeg" alt="Gallery 12"></div>
+</div>
+</div>
+</div>
+
+<div id="contact" class="tab">
+<h1 class="page">Contact</h1>
+<div class="contact-layout">
+    <div class="contact-grid">
+        <a href="mailto:imanfiqah00@gmail.com" class="box">
+            <h3>📧 Email</h3>
+            <p>imanfiqah00@gmail.com</p>
+        </a>
+        <a href="tel:+6011-25582000" class="box">
+            <h3>📱 Phone</h3>
+            <p>+60 11-25582000</p>
+        </a>
+        <a href="https://maps.google.com/?q=Johor+Bahru" target="_blank" class="box">
+            <h3>📍 Location</h3>
+            <p>Johor Bahru, Johor</p>
+        </a>
+        <a href="https://www.instagram.com/imn.fqh/" target="_blank" class="box">
+            <h3>📸 Instagram</h3>
+            <p>@imn.fqh</p>
+        </a>
+    </div>
+
+    <div class="map-box">
+        <h3>🗺️ Maps </h3>
+        <p>Click this picture to see my university's place:</p>
+        
+        <div class="image-map-container">
+            <img src="segamat.jpeg" alt="UiTM Map" usemap="#workmap" width="400" height="379">
+
+            <map name="workmap">
+                <area shape="rect" coords="34,44,270,350" alt="UiTM Map" href="https://www.google.com/maps/place/UiTM+Cawangan+Johor,+Kampus+Segamat/@2.4879644,102.7293026,17z/data=!3m1!4b1!4m6!3m5!1s0x31ce2c6ce929a871:0xc0dfa5fe6922a589!8m2!3d2.4879644!4d102.7293026!16s%2Fg%2F187cd8bw?entry=ttu&g_ep=EgoyMDI2MDYxMy4wIKXMDSoASAFQAw%3D%3D" target="_blank">
+            </map>
+        </div>
+    </div>
+</div>
+</div>
+
+</main>
+</div>
+
+<footer class="footer">
+<h3>My Personal Blogger</h3>
+<p>Showcasing My Skills, Experiences & Personal Journey.</p>
+<p>Copyright© 2026 by Nurul Iman Afiqah Binti Mohd Esa. All Rights Reserved.</p>
+<p>Date Created : June 2026</p>
+<p>Last updated : 16.06.2026</p>
+</footer>
+
+<script>
+function showTab(id,el){
+document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+document.getElementById(id).classList.add('active');
+document.querySelectorAll('.menu a').forEach(a=>a.classList.remove('active'));
+el.classList.add('active');
+}
+
+function navigateToTab(tabId, anchorId) {
+    const targetMenuLink = document.getElementById('menu-' + tabId);
+    if(targetMenuLink) {
+        showTab(tabId, targetMenuLink);
+        setTimeout(() => {
+            const targetElement = document.getElementById(anchorId);
+            if(targetElement) {
+                targetElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        }, 150);
+    }
+}
+
+function updateDateTime() {
+    const now = new Date();
+    const dateOptions = { day: 'numeric', month: 'long', year: 'numeric' };
+    const formattedDate = now.toLocaleDateString('en-GB', dateOptions);
+    const formattedTime = now.toLocaleTimeString('en-US', { hour12: true });
+    
+    document.getElementById('live-date').innerText = formattedDate;
+    document.getElementById('live-time').innerText = formattedTime;
+}
+updateDateTime();
+setInterval(updateDateTime, 1000);
+</script>
+</body>
+</html>
